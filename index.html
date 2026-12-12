@@ -1,0 +1,629 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal Website - Mengenal lebih dekat tentang saya, perjalanan hidup, pendidikan, dan aktivitas saya.">
+
+    <meta name="author" content="Nama Pribadi">
+
+    <title>KDD.</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#beranda" class="logo">
+                <span class="logo-symbol">Ki</span>
+                <span class="logo-text"> Dobleh<span> Dewantara</span></span>
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+                <li><a href="#tentang" class="nav-link">Biografi</a></li>
+                <li><a href="#biografi" class="nav-link">Histori</a></li>
+                <li><a href="#kontak" class="nav-link">Kontak</a></li>
+            </ul>
+
+<div class="nav-search" id="nav-search">
+
+    <form class="search-form" id="search-form">
+        <input
+            type="search"
+            id="search-input"
+            placeholder="Cari sesuatu..."
+            aria-label="Masukkan kata kunci pencarian"
+            autocomplete="off"
+        >
+
+        <button
+            type="submit"
+            class="search-submit"
+            aria-label="Cari"
+        >
+            <i class="fas fa-search"></i>
+        </button>
+    </form>
+
+    <button
+        type="button"
+        class="search-toggle"
+        id="search-toggle"
+        aria-label="Buka pencarian"
+        aria-expanded="false"
+        aria-controls="search-form"
+    >
+        <i class="fas fa-search"></i>
+    </button>
+
+</div>
+
+            <button class="hamburger" id="hamburger"
+                aria-label="Buka navigasi" aria-expanded="false"
+                aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ================= BERANDA ================= -->
+        <section class="hero section" id="beranda">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <div class="hero-label">
+                        <span class="status-dot"></span>
+                        WELCOME TO MY PERSONAL WEBSITE
+                    </div>
+
+                    <p class="hero-greeting">Halo, perkenalkan saya</p>
+
+                    <h1>
+                        Ulil <span>Abshor.</span>
+                    </h1>
+
+                    <h2>
+                        A Student & <span>Creative Thinker.</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        Saya adalah seorang mahasiswa yang memiliki
+                        ketertarikan pada dunia pemikiran, filsafat,
+                        teknologi, dan pengembangan diri.
+                        Saya percaya bahwa setiap proses adalah
+                        bagian dari perjalanan untuk terus bertumbuh.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#tentang" class="btn btn-primary">
+                            Tentang Saya
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#kontak" class="btn btn-outline">
+                            Hubungi Saya
+                        </a>
+                    </div>
+
+                    <div class="hero-social">
+                        <span>FOLLOW ME</span>
+
+                        <a href="https://www.instagram.com/ulil_ashr?fqnt=bzZ0Z3Fhbmxod25q" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="https://www.facebook.com/share/1EbUD2yhuW/" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="https://youtube.com/@kidoblehdewantara?si=GM42Sbdk0ip6Qyz-" aria-label="Youtube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+
+                        <a href="https://www.tiktok.com/@ki.doblehh?_r=1&_t=ZS-9C92TGlC94L" aria-label="Tiktok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="image-decoration"></div>
+
+                    <div class="profile-frame">
+                        <!-- Ganti dengan foto pribadi -->
+                        <img src="img/beranda.png"
+                             alt="Foto profil Ulil Abshor">
+                    </div>
+
+                    <div class="floating-card">
+                        <span class="floating-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </span>
+                        <div>
+                            <strong>Keep Growing</strong>
+                            <small>Learn something new</small>
+                        </div>
+                    </div>
+
+                    <div class="hero-number">01</div>
+                </div>
+
+            </div>
+
+            <div class="hero-bottom container">
+                <span>SCROLL TO EXPLORE</span>
+                <a href="#tentang" aria-label="Scroll ke tentang">
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+                <span class="hero-line"></span>
+            </div>
+        </section>
+
+
+        <!-- ================= TENTANG ================= -->
+        <section class="about section" id="tentang">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">GET TO KNOW ME</span>
+                    <h2>Biografi <span>Saya.</span></h2>
+                    <p>
+                        Sedikit cerita tentang siapa saya,
+                        apa yang saya sukai, dan bagaimana saya
+                        memandang kehidupan.
+                    </p>
+                </div>
+
+                <div class="about-content">
+
+                    <div class="about-image">
+                        <div class="about-image-frame">
+                            <!-- Ganti dengan foto atau ilustrasi -->
+                            <img src="img/biografi.png"
+                                 alt="Aktivitas dan keseharian saya">
+                        </div>
+
+                        <div class="about-image-caption">
+                            <span>01 / ABOUT ME</span>
+                        </div>
+                    </div>
+
+                    <div class="about-text">
+
+                        <h3>
+                            Belajar, berpikir, dan terus berkembang.
+                        </h3>
+
+                        <p>
+                            Nama saya Ulil Abshor, lahir di Kabupaten 
+                            Semarang pada 11 Februari 2007. 
+                            Saya berasal dari Dusun Jambe, Desa Dadapayam, 
+                            RT 02/RW 05, Kecamatan Suruh, Kabupaten Semarang. 
+                            Dalam keseharian saya biasa dipanggil Ulil, 
+                            meskipun orang-orang lebih sering 
+                            mengenal saya dengan panggilan “Dobleh”.
+                        </p>
+
+                        <p>
+                            Saya merupakan anak dari Bapak Munasikhin dan 
+                            Ibu Siti Muawanah, yang keduanya bekerja 
+                            sebagai petani. Saya tumbuh dalam lingkungan 
+                            keluarga sederhana yang mengajarkan saya 
+                            berbagai hal tentang kehidupan, terutama 
+                            mengenai kerja keras, kesabaran, dan 
+                            bagaimana menghargai setiap proses yang dijalani.
+                        </p>
+
+                        <p>
+                            Saya juga sebagai mahasiswa dengan 
+                            jurusan Aqidah dan Filsafat Islam.
+                            Bagi saya, kehidupan merupakan perjalanan
+                            panjang untuk mencari pengetahuan,
+                            memahami diri sendiri, dan menemukan
+                            makna dari setiap pengalaman.
+                        </p>
+
+                        <p>
+                            Saya memiliki ketertarikan terhadap
+                            filsafat, pemikiran Islam, teknologi,
+                            literasi, serta berbagai hal yang dapat
+                            memperluas wawasan dan cara pandang.
+                        </p>
+
+                        <p>
+                            Saya senang mempelajari sesuatu yang baru,
+                            berdiskusi, mengeksplorasi ide, dan mencoba
+                            hal-hal yang dapat memberikan pengalaman
+                            berharga.
+                        </p>
+
+                        <div class="about-info">
+
+                            <div class="info-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <span>Pendidikan</span>
+                                    <strong>Mahasiswa</strong>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <i class="fas fa-book-open"></i>
+                                <div>
+                                    <span>Ketertarikan</span>
+                                    <strong>Filsafat & Agama</strong>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <a href="#biografi" class="text-link">
+                            Lihat Perjalanan Saya
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= BIOGRAFI ================= -->
+        <section class="biography section" id="biografi">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">MY JOURNEY</span>
+                    <h2>Perjalanan <span>Pendidikan.</span></h2>
+                    <p>
+                        Setiap perjalanan memiliki cerita.
+                        Berikut adalah beberapa bagian dari
+                        perjalanan pendidikan dan kehidupan saya.
+                    </p>
+                </div>
+
+                <div class="timeline">
+
+                    <!-- Timeline 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+
+                        <div class="timeline-card">
+                            <span class="timeline-year">2012 - 2018</span>
+
+                            <h3>Pendidikan Dasar</h3>
+
+                            <h4>
+                                <i class="fas fa-school"></i>
+                                MI DADAPAYAM 01
+                            </h4>
+
+                            <p>
+                                Awal perjalanan pendidikan saya.
+                                Pada masa ini saya mulai mengenal
+                                dunia pendidikan, belajar berbagai
+                                pengetahuan dasar, dan membangun
+                                pengalaman bersama teman-teman.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- Timeline 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+
+                        <div class="timeline-card">
+                            <span class="timeline-year">2018 - 2021</span>
+
+                            <h3>Pendidikan Menengah Pertama</h3>
+
+                            <h4>
+                                <i class="fas fa-book"></i>
+                                MTs DARUL ULUM SURUH
+                            </h4>
+
+                            <p>
+                                Masa ketika saya mulai mengembangkan
+                                kemampuan, memperluas wawasan,
+                                serta mendapatkan berbagai
+                                pengalaman baru dalam kehidupan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+
+                        <div class="timeline-card">
+                            <span class="timeline-year">2021 - 2024</span>
+
+                            <h3>Pendidikan Menengah Atas</h3>
+
+                            <h4>
+                                <i class="fas fa-book"></i>
+                                SMK ROUDLOTUL FURQON BANYUBIRU
+                            </h4>
+
+                            <p>
+                                masa ketika saya mulai mematangkan jati diri, 
+                                memperdalam minat dan bakat, serta mempersiapkan diri 
+                                untuk melangkah menuju masa depan.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- Timeline 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+
+                        <div class="timeline-card">
+                            <span class="timeline-year">2025 - SEKARANG</span>
+
+                            <h3>Pendidikan Tinggi</h3>
+
+                            <h4>
+                                <i class="fas fa-university"></i>
+                                UIN SALATIGA
+                            </h4>
+
+                            <p>
+                                Saat ini saya sedang menempuh
+                                pendidikan tinggi di jurusan
+                                Aqidah dan Filsafat Islam.
+                                Saya mempelajari berbagai pemikiran,
+                                konsep ketuhanan, filsafat, serta
+                                persoalan kehidupan manusia.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= KONTAK ================= -->
+        <section class="contact section" id="kontak">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">GET IN TOUCH</span>
+                    <h2>Mari <span>Terhubung.</span></h2>
+                    <p>
+                        Terbuka untuk berdiskusi, berbagi ide,
+                        bertukar pengalaman, maupun sekadar
+                        menyapa.
+                    </p>
+                </div>
+
+                <div class="contact-content">
+
+                    <!-- Informasi Kontak -->
+                    <div class="contact-info">
+
+                        <h3>Let's start a conversation.</h3>
+
+                        <p>
+                            Jangan ragu untuk menghubungi saya
+                            melalui beberapa platform berikut.
+                        </p>
+
+                        <div class="contact-list">
+
+                            <a href="mailto:ulilabshor1102@gmail.com"
+                               class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+
+                                <div>
+                                    <span>Email</span>
+                                    <strong>ulilabshor1102@gmail.com</strong>
+                                </div>
+                            </a>
+
+                            <a href="https://wa.me/6285601642505"
+                               class="contact-item"
+                               target="_blank" rel="noopener noreferrer">
+                                <div class="contact-icon">
+                                    <i class="fab fa-whatsapp"></i>
+                                </div>
+
+                                <div>
+                                    <span>WhatsApp</span>
+                                    <strong>+6285601642505</strong>
+                                </div>
+                            </a>
+                            
+                            <a href="https://www.facebook.com/share/1EbUD2yhuW/"
+                               class="contact-item"
+                               target="_blank" rel="noopener noreferrer">
+                                <div class="contact-icon">
+                                    <i class="fab fa-facebook-f"></i>
+                                </div>
+
+                                <div>
+                                    <span>Facebook</span>
+                                    <strong>Ulil Abshor</strong>
+                                </div>
+                            </a>
+
+                            <a href="https://www.instagram.com/ulil_ashr?fqnt=bzZ0Z3Fhbmxod25q"
+                               class="contact-item"
+                               target="_blank" rel="noopener noreferrer">
+                                <div class="contact-icon">
+                                    <i class="fab fa-instagram"></i>
+                                </div>
+
+                                <div>
+                                    <span>Instagram</span>
+                                    <strong>ulil_ashr</strong>
+                                </div>
+                            </a>
+
+                            <a href="https://www.tiktok.com/@ki.doblehh?_r=1&_t=ZS-9C92TGlC94L"
+                               class="contact-item"
+                               target="_blank" rel="noopener noreferrer">
+                                <div class="contact-icon">
+                                    <i class="fab fa-tiktok"></i>
+                                </div>
+
+                                <div>
+                                    <span>Tiktok</span>
+                                    <strong>ulil_ashr</strong>
+                                </div>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Form Kontak -->
+                    <div class="contact-form-wrapper">
+
+                        <form id="contact-form">
+
+                            <div class="form-group">
+                                <label for="name">Nama Lengkap</label>
+                                <input type="text"
+                                       id="name"
+                                       name="name"
+                                       placeholder="Masukkan nama Anda"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Alamat Email</label>
+                                <input type="email"
+                                       id="email"
+                                       name="email"
+                                       placeholder="nama@email.com"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subjek</label>
+                                <input type="text"
+                                       id="subject"
+                                       name="subject"
+                                       placeholder="Apa yang ingin dibicarakan?"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Pesan</label>
+                                <textarea id="message"
+                                          name="message"
+                                          rows="5"
+                                          placeholder="Tuliskan pesan Anda..."
+                                          required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">
+                                Kirim Pesan
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <a href="#beranda" class="logo">
+                    <span class="logo-symbol">Ki</span>
+                    <span class="logo-text">
+                        Dobleh <span>Dewantara</span>
+                    </span>
+                </a>
+
+                <p>
+                    Terus belajar, terus bertumbuh,
+                    dan jangan berhenti mencari makna.
+                </p>
+
+                <div class="footer-social">
+
+                        <a href="https://www.instagram.com/ulil_ashr?fqnt=bzZ0Z3Fhbmxod25q" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="https://www.facebook.com/share/1EbUD2yhuW/" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="https://youtube.com/@kidoblehdewantara?si=GM42Sbdk0ip6Qyz-" aria-label="Youtube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        
+                        <a href="https://www.tiktok.com/@ki.doblehh?_r=1&_t=ZS-9C92TGlC94L" aria-label="Tiktok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        
+                        <a href="https://wa.me/6285601642505" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                        </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; <span id="current-year"></span>
+                    Ulil Abshor. All Rights Reserved.
+                </p>
+
+                <a href="#beranda">
+                    Back to Top
+                    <i class="fas fa-arrow-up"></i>
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- JavaScript External -->
+    <script src="script.js"></script>
+
+</body>
+</html>
